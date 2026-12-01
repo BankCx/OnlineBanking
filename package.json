@@ -24,6 +24,12 @@
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^14.4.3"
   },
+  "overrides": {
+    "websocket-driver": "0.8.2"
+  },
+  "resolutions": {
+    "websocket-driver": "0.8.2"
+  },
   "browserslist": {
     "production": [
       ">0.2%",
